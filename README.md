@@ -9,5 +9,3 @@ I read the GitHub repo (keshusharmamrt/M5-Walmart-Sales-Forecasting). The Kaggle
 ## Known limits
 
 - Festival effect cannot be learned well from one year. With 2 to 3 years it will improve. Until then, check festival weeks by hand.
-- Sample data in this repo is fake.
-- Festival dates are from my knowledge, please verify them against a calendar.
