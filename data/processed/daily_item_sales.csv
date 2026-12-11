@@ -1,0 +1,342 @@
+date,outlet_id,item,item_code,category,qty,revenue
+2026-03-01,SARJAPUR,Abc Juice,abc juice,Juices [Cr],1.0,129.0
+2026-03-03,SARJAPUR,Aloo Onion Paratha (1 Pc),aloo onion paratha.,"Breakfast, Lunch & Dinner [MM]",1.0,89.0
+2026-03-01,SARJAPUR,Aloo Onion Paratha (2pcs),aloo onion paratha.,"Breakfast, Lunch & Dinner [MM]",1.0,149.0
+2026-03-02,SARJAPUR,Aloo Paratha (1 Pc),131,"Breakfast, Lunch & Dinner [MM]",6.0,534.0
+2026-03-02,SARJAPUR,Aloo Paratha (2pcs),131,"Breakfast, Lunch & Dinner [MM]",1.0,149.0
+2026-03-01,SARJAPUR,Andhra Burfi (1 Pc),Andhra Burfi,Sweets [Mm],1.0,40.0
+2026-03-03,SARJAPUR,Andhra Burfi (1 Pc),Andhra Burfi,Sweets [Mm],5.0,200.0
+2026-03-01,SARJAPUR,Andhra Burfi (250 Gm),Andhra Burfi,Sweets [Mm],1.0,195.0
+2026-03-01,SARJAPUR,Anguri Peda (1 Kg),anguri peda.,Sweets [Mm],0.1,69.0
+2026-03-02,SARJAPUR,Anguri Peda (1 Kg),anguri peda.,Sweets [Mm],0.1,69.0
+2026-03-03,SARJAPUR,Anguri Peda (1 Pc),anguri peda.,Sweets [Mm],2.0,60.0
+2026-03-03,SARJAPUR,Anjeer Dryfruit  Burfi (1 Pc),kaju dates barfe,Healthy Sweets,2.0,110.0
+2026-03-01,SARJAPUR,Atta Laddu [mm] (1 Pc),Atta ladoo,Sweets [Mm],1.0,40.0
+2026-03-02,SARJAPUR,Atta Laddu [mm] (1 Pc),Atta ladoo,Sweets [Mm],1.0,40.0
+2026-03-01,SARJAPUR,Atta Namak Para,atta namak para,Savouries[MM],1.0,119.0
+2026-03-03,SARJAPUR,Badam Ginni (500gm),badam ginni,Sweets [Mm],1.0,370.0
+2026-03-02,SARJAPUR,Balu Shahi [mm] (1 Pc),0,Sweets [Mm],1.0,40.0
+2026-03-02,SARJAPUR,Banarsi Aloo Tikki  Chaat,18,Chaat [Mm],5.0,521.0
+2026-03-02,SARJAPUR,"Banarsi Special ,bedmi Puri, Aloo Sabzi With Meetha Kaddu","kachori ,kadu ,aloo","Breakfast, Lunch & Dinner [MM]",1.0,169.0
+2026-03-03,SARJAPUR,"Banarsi Special ,bedmi Puri, Aloo Sabzi With Meetha Kaddu","kachori ,kadu ,aloo","Breakfast, Lunch & Dinner [MM]",1.0,169.0
+2026-03-01,SARJAPUR,Belgian Dark Chocolate Icecream,202,Ice Creams [Cr],1.0,236.19
+2026-03-02,SARJAPUR,Besan Laddu [mm] (1 Kg),8,Sweets [Mm],0.2,144.72
+2026-03-01,SARJAPUR,Besan Laddu [mm] (1 Pc),8,Sweets [Mm],1.0,35.0
+2026-03-02,SARJAPUR,Besan Laddu [mm] (1 Pc),8,Sweets [Mm],2.0,70.0
+2026-03-03,SARJAPUR,Besan Laddu [mm] (250 Gm),8,Sweets [Mm],1.0,180.0
+2026-03-02,SARJAPUR,Big Rasgulla (1 Piece),big rasgulla,A2 Bengali Sweets,2.0,70.0
+2026-03-03,SARJAPUR,Big Rasgulla (1 Piece),big rasgulla,A2 Bengali Sweets,5.0,175.0
+2026-03-02,SARJAPUR,Big Rasgulla (10 Pcs),big rasgulla,A2 Bengali Sweets,1.0,350.0
+2026-03-03,SARJAPUR,Big Rasgulla (10 Pcs),big rasgulla,A2 Bengali Sweets,1.0,350.0
+2026-03-01,SARJAPUR,Bisleri [mm] (1 Liter),10,Beverages [Mm],1.0,20.0
+2026-03-02,SARJAPUR,Bisleri [mm] (1 Liter),10,Beverages [Mm],3.0,60.0
+2026-03-03,SARJAPUR,Bisleri [mm] (1 Liter),10,Beverages [Mm],1.0,20.0
+2026-03-01,SARJAPUR,Bisleri [mm] (500 Ml),10,Beverages [Mm],6.0,60.0
+2026-03-03,SARJAPUR,Bisleri [mm] (500 Ml),10,Beverages [Mm],3.0,30.0
+2026-03-03,SARJAPUR,Black Coffee,black coffee,Hot Beverages [Cr],1.0,59.0
+2026-03-01,SARJAPUR,Butter Milk [mm],138,Beverages [Mm],10.0,600.0
+2026-03-01,SARJAPUR,CHOCO BROWNIE,"choco brownie.,",Ice Creams [Cr],1.0,79.0
+2026-03-03,SARJAPUR,CHOCO BROWNIE,"choco brownie.,",Ice Creams [Cr],2.0,158.0
+2026-03-02,SARJAPUR,Cappuccino Coffee [cr],252,Hot Beverages [Cr],1.0,89.0
+2026-03-03,SARJAPUR,Cappuccino Coffee [cr],252,Hot Beverages [Cr],4.0,356.0
+2026-03-01,SARJAPUR,Chaat Aloo Tikki Chole [mm],18,Chaat [Mm],1.0,99.0
+2026-03-03,SARJAPUR,Chaat Aloo Tikki Chole [mm],18,Chaat [Mm],3.0,323.0
+2026-03-01,SARJAPUR,Chaat Aloo Tikki Dahi [mm],19,Chaat [Mm],2.0,158.0
+2026-03-03,SARJAPUR,Chaat Bhel Poori [mm],21,Chaat [Mm],1.0,69.0
+2026-03-03,SARJAPUR,Chaat Bun Tikki [mm],22,Chaat [Mm],4.0,316.0
+2026-03-03,SARJAPUR,Chaat Dahi Poori [mm],23,Chaat [Mm],2.0,138.0
+2026-03-01,SARJAPUR,Chaat Kachori Chaat [mm],63,Chaat [Mm],1.0,99.0
+2026-03-03,SARJAPUR,Chaat Kachori Chaat [mm],63,Chaat [Mm],3.0,297.0
+2026-03-01,SARJAPUR,Chaat Masala Poori [mm],25,Chaat [Mm],1.0,69.0
+2026-03-02,SARJAPUR,Chaat Masala Poori [mm],25,Chaat [Mm],1.0,69.0
+2026-03-02,SARJAPUR,Chaat Pao Bhaji [mm],28,Chaat [Mm],3.0,327.0
+2026-03-03,SARJAPUR,Chaat Pao Bhaji [mm],28,Chaat [Mm],1.0,99.0
+2026-03-01,SARJAPUR,Chaat Raj Kachori [mm],30,Chaat [Mm],1.0,109.0
+2026-03-03,SARJAPUR,Chaat Raj Kachori [mm],30,Chaat [Mm],1.0,109.0
+2026-03-01,SARJAPUR,Chaat Samosa Chole [mm],31,Chaat [Mm],5.0,495.0
+2026-03-02,SARJAPUR,Chaat Samosa Chole [mm],31,Chaat [Mm],2.0,198.0
+2026-03-03,SARJAPUR,Chaat Samosa Chole [mm],31,Chaat [Mm],1.0,99.0
+2026-03-01,SARJAPUR,Chaat Samosa Dahi [mm],32,Chaat [Mm],2.0,158.0
+2026-03-01,SARJAPUR,Champakali (1 Pc),champakali,Sweets [Mm],3.0,120.0
+2026-03-02,SARJAPUR,Champakali (1 Pc),champakali,Sweets [Mm],4.0,160.0
+2026-03-01,SARJAPUR,Chandrakala [mm] (1 Pc),35,Sweets [Mm],1.0,40.0
+2026-03-03,SARJAPUR,Chandrakala [mm] (1 Pc),35,Sweets [Mm],4.0,160.0
+2026-03-01,SARJAPUR,Chandrakala [mm] (250 Gm),35,Sweets [Mm],1.0,198.0
+2026-03-01,SARJAPUR,Chhana Roll,chhana roll,Sweets [Mm],2.0,100.0
+2026-03-01,SARJAPUR,Chocolate [cr],226,Ice Creams [Cr],1.0,79.0
+2026-03-01,SARJAPUR,Chola Bhatur (1 Pc),chola bhatur,Chaat [Mm],1.0,110.0
+2026-03-02,SARJAPUR,Chola Bhatur (1 Pc),chola bhatur,Chaat [Mm],1.0,110.0
+2026-03-03,SARJAPUR,Chola Bhatur (1 Pc),chola bhatur,Chaat [Mm],2.0,220.0
+2026-03-01,SARJAPUR,Chola Bhatur (2Pcs),chola bhatur,Chaat [Mm],2.0,300.0
+2026-03-02,SARJAPUR,Chola Bhatur (2Pcs),chola bhatur,Chaat [Mm],2.0,300.0
+2026-03-03,SARJAPUR,Chola Bhatura Combo,chola bhatura combo,"Breakfast, Lunch & Dinner [MM]",1.0,249.0
+2026-03-02,SARJAPUR,Chola Bhatura [mm],chola bhatura [mm].,"Breakfast, Lunch & Dinner [MM]",1.0,150.0
+2026-03-01,SARJAPUR,Chole Bhature (2 Pcs),chole bhature (2 pcs,"Breakfast, Lunch & Dinner [MM]",8.0,1432.0
+2026-03-02,SARJAPUR,Chole Bhature (2 Pcs),chole bhature (2 pcs,"Breakfast, Lunch & Dinner [MM]",2.0,358.0
+2026-03-01,SARJAPUR,Chumchum,chumchum,A2 Bengali Sweets,1.0,40.0
+2026-03-03,SARJAPUR,Chumchum,chumchum,A2 Bengali Sweets,4.0,165.0
+2026-03-01,SARJAPUR,Classic Fruit Sundae,152,Sundaes [Cr],1.0,227.62
+2026-03-01,SARJAPUR,Cocktail Dal Samosa [mm],43,Namkeen [Mm],0.5,257.15
+2026-03-01,SARJAPUR,Cookie And Cream [cr],227,Ice Creams [Cr],1.0,79.0
+2026-03-01,SARJAPUR,Dahi Bhalla,46,Chaat [Mm],2.0,178.0
+2026-03-03,SARJAPUR,Dahi Bhalla,46,Chaat [Mm],1.0,89.0
+2026-03-01,SARJAPUR,Dahi Bhalle Papdi,dahi bhalle papdi,Chaat [Mm],1.0,99.0
+2026-03-03,SARJAPUR,Dahi Bhalle Papdi,dahi bhalle papdi,Chaat [Mm],1.0,99.0
+2026-03-01,SARJAPUR,Dahi Papdi,dahi papdi.,Chaat [Mm],1.0,69.0
+2026-03-03,SARJAPUR,Dahi Papdi,dahi papdi.,Chaat [Mm],2.0,138.0
+2026-03-02,SARJAPUR,Dal Kachori With Alloo Sabzi Single,dal kachori with all,Chaat [Mm],1.0,69.0
+2026-03-03,SARJAPUR,Dates Khajur Barfi (1 Pc),dates khajur barfi.,Healthy Sweets,2.0,80.0
+2026-03-01,SARJAPUR,Dbc Waffle [cr] (8 Inch),241,Belgian waffles,2.0,544.24
+2026-03-01,SARJAPUR,Ddun Bun Tikki (per Plate),22,Chaat [Mm],2.0,178.0
+2026-03-02,SARJAPUR,Ddun Bun Tikki (per Plate),22,Chaat [Mm],1.0,99.0
+2026-03-01,SARJAPUR,Death By Chocolate (Large),150,Sundaes [Cr],3.0,625.71
+2026-03-01,SARJAPUR,Death By Chocolate (Small),150,Sundaes [Cr],2.0,340.96
+2026-03-01,SARJAPUR,Delhi Samosa (1 Pc) (1 Pc),MM 502..,Chaat [Mm],21.0,735.0
+2026-03-02,SARJAPUR,Delhi Samosa (1 Pc) (1 Pc),MM 502..,Chaat [Mm],12.0,381.6
+2026-03-03,SARJAPUR,Delhi Samosa (1 Pc) (1 Pc),MM 502..,Chaat [Mm],22.0,770.0
+2026-03-01,SARJAPUR,Delhi Samosa (1 Pc) (10 Pcs),MM 502..,Chaat [Mm],2.0,680.0
+2026-03-02,SARJAPUR,Delhi Samosa (1 Pc) (10 Pcs),MM 502..,Chaat [Mm],1.0,340.0
+2026-03-03,SARJAPUR,Delhi Samosa (1 Pc) (10 Pcs),MM 502..,Chaat [Mm],1.0,340.0
+2026-03-01,SARJAPUR,Delhi Samosa (1 Pc) (15 Pcs),MM 502..,Chaat [Mm],1.0,470.0
+2026-03-01,SARJAPUR,Delhi Samosa (1 Pc) (5 Pcs),MM 502..,Chaat [Mm],1.0,170.0
+2026-03-02,SARJAPUR,Delhi Samosa (1 Pc) (5 Pcs),MM 502..,Chaat [Mm],1.0,170.0
+2026-03-03,SARJAPUR,Delhi Samosa (1 Pc) (5 Pcs),MM 502..,Chaat [Mm],1.0,170.0
+2026-03-03,SARJAPUR,Delhi Samosa (1 Pc) (50 Pcs),MM 502..,Chaat [Mm],1.0,1725.0
+2026-03-01,SARJAPUR,Dodha Barfi (1 Pc),dodha barf,Sweets [Mm],1.0,40.0
+2026-03-01,SARJAPUR,Dodha Barfi (250 Gm),dodha barf,Sweets [Mm],1.0,188.0
+2026-03-02,SARJAPUR,Dodha Barfi (250 Gm),dodha barf,Sweets [Mm],1.0,188.0
+2026-03-01,SARJAPUR,Dodha Barfi (500gm),dodha barf,Sweets [Mm],1.0,375.0
+2026-03-03,SARJAPUR,Dry Gunjiya (1 Kg),dry gunjiya,Holi Special,2.0,1780.0
+2026-03-02,SARJAPUR,Extra Bhatura,"Extra Bhatura.,",Chaat [Mm],1.0,40.0
+2026-03-01,SARJAPUR,Family Combo Samosa (4) + Jalebi (250gm),family combo samosa,Combos [MM],1.0,335.0
+2026-03-02,SARJAPUR,Family Jalebi Pack,5656,Combos [MM],1.0,195.0
+2026-03-03,SARJAPUR,Family Jalebi Pack,5656,Combos [MM],1.0,195.0
+2026-03-01,SARJAPUR,GUDBUD Sundae,tropical bliss,Sundaes [Cr],1.0,246.67
+2026-03-02,SARJAPUR,GUDBUD Sundae,tropical bliss,Sundaes [Cr],1.0,246.67
+2026-03-01,SARJAPUR,Ghee Besan Ladoo (250 Gm),8,Sweets [Mm],1.0,195.0
+2026-03-02,SARJAPUR,Ghee Besan Ladoo (250 Gm),8,Sweets [Mm],1.0,195.0
+2026-03-03,SARJAPUR,Ghee Chandrakala (1 Kg),35,Sweets [Mm],1.0,790.0
+2026-03-02,SARJAPUR,Ghee Chandrakala (1 Pc),35,Sweets [Mm],1.0,45.0
+2026-03-03,SARJAPUR,Ghee Chandrakala (250 Gm),35,Sweets [Mm],1.0,198.0
+2026-03-03,SARJAPUR,Ghee Chandrakala (500gm),35,Sweets [Mm],1.0,395.0
+2026-03-03,SARJAPUR,Ghee Gujiya Gift Box Big,gujia gift box,Holi Special,1.0,840.0
+2026-03-03,SARJAPUR,Ghee Gulab Jamun (1 Pc),56,Sweets [Mm],5.0,183.0
+2026-03-01,SARJAPUR,Ghee Gulab Jamun (10 Pcs),56,Sweets [Mm],1.0,390.0
+2026-03-01,SARJAPUR,Ghee Gulab Jamun (5 Pcs),56,Sweets [Mm],1.0,195.0
+2026-03-02,SARJAPUR,Ghee Gulab Jamun (5 Pcs),56,Sweets [Mm],1.0,195.0
+2026-03-02,SARJAPUR,Ghee Jalebi (250 Gm),61,Sweets [Mm],3.0,585.0
+2026-03-03,SARJAPUR,Ghee Jalebi (250 Gm),61,Sweets [Mm],1.0,195.0
+2026-03-01,SARJAPUR,Ghee Jalebi (500gm),61,Sweets [Mm],2.0,780.0
+2026-03-03,SARJAPUR,Ghee Jalebi (500gm),61,Sweets [Mm],1.0,390.0
+2026-03-02,SARJAPUR,Ghee Jalebi Whth Dahi,ghee jalebi whth dah,Sweets [Mm],1.0,100.0
+2026-03-01,SARJAPUR,Ghee Jalebi With Rabdi,ghee jalebi with rab,Sweets [Mm],1.0,150.0
+2026-03-02,SARJAPUR,Ghee Jalebi With Rabdi,ghee jalebi with rab,Sweets [Mm],1.0,150.0
+2026-03-03,SARJAPUR,Ghee Mawa  Gujiya (1 Kg),57,Sweets [Mm],8.11,7033.45
+2026-03-02,SARJAPUR,Ghee Mawa  Gujiya (500gm),57,Sweets [Mm],15.0,6475.0
+2026-03-03,SARJAPUR,Ghee Mawa  Gujiya (500gm),57,Sweets [Mm],8.0,3510.0
+2026-03-02,SARJAPUR,Ghee Mawa Gujiya (250 Gm),57,Sweets [Mm],14.0,3069.0
+2026-03-03,SARJAPUR,Ghee Mawa Gujiya (250 Gm),57,Holi Special,19.0,4221.0
+2026-03-01,SARJAPUR,Ghee Mawa Gujiya (500gm),57,Sweets [Mm],9.0,3918.28
+2026-03-03,SARJAPUR,Ghee Mawa Gujiya (500gm),57,Holi Special,19.0,8168.28
+2026-03-01,SARJAPUR,Ghee Motichoor Laddo (1 Kg),89,Sweets [Mm],1.35,980.04
+2026-03-03,SARJAPUR,Ghee Motichoor Laddo (250 Gm),89,Sweets [Mm],4.0,740.0
+2026-03-02,SARJAPUR,Ghee Motichoor Laddo (500gm),89,Sweets [Mm],1.0,370.0
+2026-03-02,SARJAPUR,Ghee Mysore Pakpak (250 Gm),91,Sweets [Mm],1.0,225.0
+2026-03-01,SARJAPUR,Ghee Mysore Pakpak (500gm),91,Sweets [Mm],1.0,385.0
+2026-03-02,SARJAPUR,Ghee Thekua (1 Kg),ghee thekua,Thekua,0.35,276.5
+2026-03-03,SARJAPUR,Ghee Thekua (1 Kg),ghee thekua,Thekua,1.0,790.0
+2026-03-01,SARJAPUR,Ghee Thekua (250 Gm),ghee thekua,Thekua,6.0,1305.0
+2026-03-03,SARJAPUR,Ghee Thekua (250 Gm),ghee thekua,Thekua,2.0,395.34
+2026-03-03,SARJAPUR,Ghee Thekua (500gm),ghee thekua,Thekua,1.0,445.0
+2026-03-02,SARJAPUR,Gifting Dry Fruit Mix Sweet Boxes 500gm,dry fruit sweet gift,Festive Sweet Gifting,2.0,1698.0
+2026-03-03,SARJAPUR,Gifts Hamper,gifts hamper,Sweet Boxes [Mm],1.0,375.0
+2026-03-02,SARJAPUR,Gud Rasgulla (1 Pc),Gud  rasgulla,A2 Bengali Sweets,4.0,140.0
+2026-03-03,SARJAPUR,Gud Rasgulla (1 Pc),Gud  rasgulla,A2 Bengali Sweets,2.0,74.0
+2026-03-03,SARJAPUR,Gud Rasgulla (5 Pcs),Gud  rasgulla,A2 Bengali Sweets,1.0,195.0
+2026-03-01,SARJAPUR,Gujiya [mm] (1 Kg),57,Sweets [Mm],5.25,4147.5
+2026-03-02,SARJAPUR,Gujiya [mm] (1 Kg),57,Sweets [Mm],8.55,7254.5
+2026-03-03,SARJAPUR,Gujiya [mm] (1 Kg),57,Holi Special,6.43,5379.7
+2026-03-01,SARJAPUR,Gujiya [mm] (1 Pc),57,Sweets [Mm],10.0,400.0
+2026-03-02,SARJAPUR,Gujiya [mm] (1 Pc),57,Sweets [Mm],3.0,120.0
+2026-03-03,SARJAPUR,Gujiya [mm] (1 Pc),57,Holi Special,8.0,320.0
+2026-03-01,SARJAPUR,Gujiya [mm] (250 Gm),57,Sweets [Mm],11.0,2267.59
+2026-03-03,SARJAPUR,Gujiya [mm] (250 Gm),57,Sweets [Mm],7.0,1494.0
+2026-03-01,SARJAPUR,Gujiya(holi Special) (250 Gm),AHS5,Holi Special,1.0,180.0
+2026-03-01,SARJAPUR,Gulab Jamun [mm] (1 Pc),56,Sweets [Mm],12.0,420.0
+2026-03-02,SARJAPUR,Gulab Jamun [mm] (1 Pc),56,Sweets [Mm],8.0,296.0
+2026-03-01,SARJAPUR,Gur Paara [250gm] (250 Gm),58,Savouries[MM],4.0,566.0
+2026-03-02,SARJAPUR,Gur Paara [250gm] (250 Gm),58,Savouries[MM],1.0,148.0
+2026-03-03,SARJAPUR,Gur Paara [250gm] (500 Gm),58,Savouries[MM],1.0,244.9
+2026-03-03,SARJAPUR,Gur Paara [mm] (250 Gm),58,Savouries[MM],4.0,579.0
+2026-03-02,SARJAPUR,Gur Rasgulla,gur rasgulla.,A2 Bengali Sweets,1.0,35.0
+2026-03-03,SARJAPUR,Guruji Thandai 750ml,guruji thandai 750ml,Beverages [Mm],1.0,399.0
+2026-03-01,SARJAPUR,Hot Chocolate Fudge  [cr] (Large),149,Sundaes [Cr],3.0,498.95
+2026-03-03,SARJAPUR,Hot Chocolate Fudge  [cr] (Large),149,Sundaes [Cr],1.0,169.0
+2026-03-01,SARJAPUR,Ice Cream Scoop,ice cream scoop,Ice Creams [Cr],8.0,632.0
+2026-03-02,SARJAPUR,Ice Cream Scoop,ice cream scoop,Ice Creams [Cr],6.0,474.0
+2026-03-03,SARJAPUR,Ice Cream Scoop,ice cream scoop,Ice Creams [Cr],2.0,229.0
+2026-03-02,SARJAPUR,Indoori Chatpatha Mixture (1 Kg),indoori chatpatha m,Namkeen [Mm],0.25,128.57
+2026-03-01,SARJAPUR,Jalbi Ghee [mm] (1 Kg),61,Sweets [Mm],0.45,297.0
+2026-03-02,SARJAPUR,Jalbi Ghee [mm] (1 Kg),61,Sweets [Mm],0.1,66.0
+2026-03-01,SARJAPUR,Jalbi Ghee [mm] (250 Gm),61,Sweets [Mm],5.0,915.0
+2026-03-01,SARJAPUR,Kachori Daal [mm],64,Chaat [Mm],7.0,220.0
+2026-03-02,SARJAPUR,Kachori Daal [mm],64,Chaat [Mm],4.0,120.0
+2026-03-03,SARJAPUR,Kachori Daal [mm],64,Chaat [Mm],3.0,90.0
+2026-03-01,SARJAPUR,Kachori Onion [mm],65,Chaat [Mm],6.0,222.0
+2026-03-02,SARJAPUR,Kachori Onion [mm],65,Chaat [Mm],7.0,257.0
+2026-03-01,SARJAPUR,Kaju Kalash (1 Pc),Kaju Kalash,Premium Dry Fruit Sweets,2.0,80.0
+2026-03-03,SARJAPUR,Kaju Katli (1 Piece),69,Premium Dry Fruit Sweets,3.0,75.0
+2026-03-01,SARJAPUR,Kaju Katli [mm] (1 Kg),69,Premium Dry Fruit Sweets,1.0,1080.0
+2026-03-03,SARJAPUR,Kaju Katli [mm] (1 Kg),69,Premium Dry Fruit Sweets,0.6,648.0
+2026-03-02,SARJAPUR,Kaju Katli [mm] (1 Piece),69,Premium Dry Fruit Sweets,5.0,100.0
+2026-03-01,SARJAPUR,Kaju Katli [mm] (250 Gm),69,Premium Dry Fruit Sweets,3.0,910.0
+2026-03-02,SARJAPUR,Kaju Katli [mm] (250 Gm),69,Premium Dry Fruit Sweets,1.0,270.0
+2026-03-03,SARJAPUR,Kaju Katli [mm] (250 Gm),69,Premium Dry Fruit Sweets,3.0,910.0
+2026-03-01,SARJAPUR,Kaju Katli [mm] (500 Gm),69,Premium Dry Fruit Sweets,1.0,540.0
+2026-03-01,SARJAPUR,Kaju Katori [mm] (1 Pc),74,Premium Dry Fruit Sweets,1.0,40.0
+2026-03-01,SARJAPUR,Kaju Mix Sweet [mm],70,Sweets [Mm],0.29,364.8
+2026-03-01,SARJAPUR,Kala Jamun (1 Pc),75,Sweets [Mm],4.0,144.0
+2026-03-03,SARJAPUR,Kala Jamun (1 Pc),75,Sweets [Mm],4.0,156.0
+2026-03-02,SARJAPUR,Kala Jamun [mm] (1 Pc),75,Sweets [Mm],2.0,70.0
+2026-03-02,SARJAPUR,Kalakand (250 Gm),76,Sweets [Mm],1.0,185.0
+2026-03-03,SARJAPUR,Kalakand [mm] (1 Kg),76,Sweets [Mm],0.2,138.0
+2026-03-02,SARJAPUR,Kalakand [mm] (1 Pc),76,Sweets [Mm],2.0,70.0
+2026-03-03,SARJAPUR,Kanji Vada ( 2pc ),Kanji Vada ( 2pc ),Chaat [Mm],4.0,276.0
+2026-03-01,SARJAPUR,Khasta Kachori Aloo Sabzi( 2 Pcs),Khasta Kachori Aloo,"Breakfast, Lunch & Dinner [MM]",3.0,357.0
+2026-03-02,SARJAPUR,Khasta Kachori Aloo Sabzi( 2 Pcs),Khasta Kachori Aloo,"Breakfast, Lunch & Dinner [MM]",5.0,595.0
+2026-03-03,SARJAPUR,Khasta Kachori Aloo Sabzi( 2 Pcs),Khasta Kachori Aloo,"Breakfast, Lunch & Dinner [MM]",4.0,476.0
+2026-03-01,SARJAPUR,Kheer Kadam,kheer kadam.,A2 Bengali Sweets,2.0,80.0
+2026-03-03,SARJAPUR,Kheer Kadam,kheer kadam.,A2 Bengali Sweets,3.0,120.0
+2026-03-01,SARJAPUR,Khoya Mix Sweet (1 Kg),khoya mix sweet,Sweets [Mm],0.29,228.0
+2026-03-01,SARJAPUR,Kiddos Choco Sundae,162,Sundaes [Cr],2.0,302.86
+2026-03-03,SARJAPUR,Lachcha Tokri,lachcha tokri.,Chaat [Mm],1.0,128.7
+2026-03-03,SARJAPUR,Laung Lata (1 Pc),laung lata.,Sweets [Mm],3.0,165.0
+2026-03-01,SARJAPUR,Lime Soda [cr],256,Mocktail [Cr],1.0,89.0
+2026-03-02,SARJAPUR,Loaded Nuts Fruit Sundae,153,Sundaes [Cr],1.0,237.14
+2026-03-01,SARJAPUR,Lotus Biscoff Sundae,lotus biscoff sundae,Sundaes [Cr],2.0,436.2
+2026-03-03,SARJAPUR,Magadhi Kesar Peda (mm) (1 Kg),kesar peda (mm),Sweets [Mm],0.2,148.0
+2026-03-01,SARJAPUR,Magadhi Kesar Peda (mm) (250 Gm),kesar peda (mm),Sweets [Mm],1.0,185.0
+2026-03-03,SARJAPUR,Magadhi Khoya Burfi (250 Gm),magadhi khova barfe,Sweets [Mm],1.0,185.0
+2026-03-01,SARJAPUR,Malai Gulla,malai gulla,Sweets [Mm],2.0,100.0
+2026-03-01,SARJAPUR,Malai Sandwich,malai sandwich.,Sweets [Mm],5.0,200.0
+2026-03-02,SARJAPUR,Malai Sandwich,malai sandwich.,Sweets [Mm],8.0,320.0
+2026-03-03,SARJAPUR,Malai Sandwich,malai sandwich.,Sweets [Mm],1.0,40.0
+2026-03-01,SARJAPUR,Mango Icecream,207,Ice Creams [Cr],1.0,89.0
+2026-03-02,SARJAPUR,Mango [cr],207,Ice Creams [Cr],1.0,79.0
+2026-03-03,SARJAPUR,Mathura Peda (1 Pc),"mathura peda,",Sweets [Mm],1.0,30.0
+2026-03-03,SARJAPUR,Mathura Peda (250 Gm),"mathura peda,",Sweets [Mm],2.0,346.0
+2026-03-01,SARJAPUR,Mathura Peda Mm (1 Kg),mathura peda,Sweets [Mm],0.15,96.0
+2026-03-01,SARJAPUR,Mathura Peda Mm (1 Pc),mathura peda,Sweets [Mm],1.0,30.0
+2026-03-02,SARJAPUR,Mathura Peda Mm (250 Gm),mathura peda,Sweets [Mm],1.0,160.0
+2026-03-01,SARJAPUR,Mawa Chamcham (250 Gm),82,Sweets [Mm],1.0,198.0
+2026-03-01,SARJAPUR,Mawa Surj Muki (1 Pc),mawa surj muki.,Sweets [Mm],2.0,70.0
+2026-03-01,SARJAPUR,Meethi Mathri,meethi mathri,Sweets [Mm],1.05,567.0
+2026-03-03,SARJAPUR,Meethi Mathri,meethi mathri,Sweets [Mm],1.25,675.0
+2026-03-01,SARJAPUR,Methi Mathri [250Gm] (250 Gm),methi mathri.,Savouries[MM],1.0,148.0
+2026-03-02,SARJAPUR,Methi Mathri [250Gm] (250 Gm),methi mathri.,Savouries[MM],1.0,148.0
+2026-03-03,SARJAPUR,Methi Mathri [250Gm] (250 Gm),methi mathri.,Savouries[MM],3.0,430.24
+2026-03-01,SARJAPUR,Methi Mathri [250Gm] (500gm),methi mathri.,Savouries[MM],1.0,270.0
+2026-03-03,SARJAPUR,Methi Mathri [250Gm] (500gm),methi mathri.,Savouries[MM],2.0,540.0
+2026-03-02,SARJAPUR,Milk Cake Special [mm] (1 Pc),121,Sweets [Mm],1.0,40.0
+2026-03-03,SARJAPUR,Milk Cake Special [mm] (1 Pc),121,Sweets [Mm],4.0,160.0
+2026-03-02,SARJAPUR,Milk Cake Special [mm] (250 Gm),121,Sweets [Mm],2.0,376.0
+2026-03-03,SARJAPUR,Milk Cake Special [mm] (500gm),121,Sweets [Mm],1.0,375.0
+2026-03-03,SARJAPUR,Milk Mysore (250 Gm),milk mysore.,Sweets [Mm],1.0,198.0
+2026-03-02,SARJAPUR,Milk Peda (250 Gm),83,Sweets [Mm],1.0,185.0
+2026-03-03,SARJAPUR,Mini Jamoon [mm],85,Sweets [Mm],0.45,342.0
+2026-03-02,SARJAPUR,Mixture [mm],87,Namkeen [Mm],0.25,128.57
+2026-03-03,SARJAPUR,Mixture [mm],87,Namkeen [Mm],0.35,180.0
+2026-03-01,SARJAPUR,Moong Dal Samosa [250gm] (250 Gm),moong dal samosa [25,Savouries[MM],1.0,148.0
+2026-03-02,SARJAPUR,Moong Dal Samosa [250gm] (250 Gm),moong dal samosa [25,Savouries[MM],1.0,148.0
+2026-03-03,SARJAPUR,Moong Dal Samosa [250gm] (250 Gm),moong dal samosa [25,Savouries[MM],3.0,431.0
+2026-03-03,SARJAPUR,Motichoor [mm] (1 Kg),89,Sweets [Mm],0.43,292.4
+2026-03-02,SARJAPUR,Motichoor [mm] (1 Pc),89,Sweets [Mm],2.0,70.0
+2026-03-03,SARJAPUR,Motichoor [mm] (1 Pc),89,Sweets [Mm],4.0,140.0
+2026-03-01,SARJAPUR,Motichoor [mm] (250 Gm),89,Sweets [Mm],1.0,170.0
+2026-03-02,SARJAPUR,Motichoor [mm] (250 Gm),89,Sweets [Mm],1.0,170.0
+2026-03-03,SARJAPUR,Mysore Pak [mm] (1 Kg),91,Sweets [Mm],0.13,100.1
+2026-03-01,SARJAPUR,Namak Para (1 Kg),namak para,Savouries[MM],0.65,351.0
+2026-03-02,SARJAPUR,Namak Para (1 Kg),namak para,Savouries[MM],0.4,216.0
+2026-03-03,SARJAPUR,Namak Para (1 Kg),namak para,Savouries[MM],2.03,1096.2
+2026-03-03,SARJAPUR,Namak Para (250 Gm),namak para,Savouries[MM],1.0,110.0
+2026-03-03,SARJAPUR,Namak Para [200gm] (250 Gm),namak para (200gm),Savouries[MM],10.0,1167.88
+2026-03-01,SARJAPUR,Nutty Fruit Delight Sundae (Small),nutty fruit delight,Sundaes [Cr],1.0,169.0
+2026-03-03,SARJAPUR,Onion Kachori,65,Chaat [Mm],5.0,191.0
+2026-03-01,SARJAPUR,Orange Detox,orange detox.,Juices [Cr],1.0,129.0
+2026-03-01,SARJAPUR,Paani Poori,26,Chaat [Mm],3.0,147.0
+2026-03-03,SARJAPUR,Paani Poori,26,Chaat [Mm],10.0,610.0
+2026-03-02,SARJAPUR,Paani Poori (6 Pcs),26,Chaat [Mm],2.0,118.0
+2026-03-01,SARJAPUR,Packing Charge [mm] (Small),95,Packaging [Mm],1.0,5.0
+2026-03-02,SARJAPUR,Packing Charge [mm] (Small),95,Packaging [Mm],4.0,20.0
+2026-03-02,SARJAPUR,Paneer Paratha (1 Pc),132,"Breakfast, Lunch & Dinner [MM]",1.0,99.0
+2026-03-03,SARJAPUR,Paneer [mm],96,Paneer [Mm],0.7,413.0
+2026-03-02,SARJAPUR,Pani Puri Pckt  65pc,pani puri pckt  65pc,Chaat [Mm],1.0,130.0
+2026-03-03,SARJAPUR,Pani Puri Pckt  65pc,pani puri pckt  65pc,Chaat [Mm],6.0,780.0
+2026-03-01,SARJAPUR,Papari Plain [mm],98,Snacks [Mm],0.2,108.0
+2026-03-02,SARJAPUR,Papari Plain [mm],98,Snacks [Mm],0.25,135.0
+2026-03-03,SARJAPUR,Papari Plain [mm],98,Snacks [Mm],0.9,486.0
+2026-03-03,SARJAPUR,Paratha Aloo [mm] (1 Pc),131,"Breakfast, Lunch & Dinner [MM]",1.0,89.0
+2026-03-01,SARJAPUR,Paratha Aloo [mm] (2Pcs),131,"Breakfast, Lunch & Dinner [MM]",1.0,149.0
+2026-03-01,SARJAPUR,Paratha Paneer [mm] (1 Pc),132,"Breakfast, Lunch & Dinner [MM]",2.0,198.0
+2026-03-03,SARJAPUR,Paratha Paneer [mm] (1 Pc),132,"Breakfast, Lunch & Dinner [MM]",1.0,99.0
+2026-03-03,SARJAPUR,Peri Peri  Namak  Para (250gm) (250 Gm),spicy namak  para,Savouries[MM],1.0,120.64
+2026-03-02,SARJAPUR,Peri Peri Namak  Para (250 Gm),spicy namak  para,Savouries[MM],1.0,135.0
+2026-03-01,SARJAPUR,Pineapple Punch [cr],pineapple punch [cr],Juices [Cr],1.0,89.0
+2026-03-01,SARJAPUR,Plain Khova,plain khova,Sweets [Mm],0.75,356.25
+2026-03-02,SARJAPUR,Plain Khova,plain khova,Sweets [Mm],0.5,237.5
+2026-03-03,SARJAPUR,Plain Khova,plain khova,Sweets [Mm],0.75,356.25
+2026-03-03,SARJAPUR,Pudina Mathri (250 Gm),pudina mathri,Savouries[MM],1.0,135.0
+2026-03-01,SARJAPUR,Pudina Mathri 200 Gm (500gm),pudina mathri,Savouries[MM],1.0,295.0
+2026-03-01,SARJAPUR,Rabdi [mm] (Small),107,Sweets [Mm],1.0,70.0
+2026-03-01,SARJAPUR,Raj Bhog [mm] (1 Pc),108,A2 Bengali Sweets,6.0,250.0
+2026-03-02,SARJAPUR,Ras Malai (5 Pcs),109,A2 Bengali Sweets,1.0,225.0
+2026-03-01,SARJAPUR,Ras Malai [mm] (1 Pc),109,A2 Bengali Sweets,16.0,640.0
+2026-03-02,SARJAPUR,Ras Malai [mm] (1 Pc),109,A2 Bengali Sweets,3.0,120.0
+2026-03-03,SARJAPUR,Ras Malai [mm] (1 Pc),109,A2 Bengali Sweets,10.0,400.0
+2026-03-01,SARJAPUR,Rasgulla [mm] (1 Pc),111,Sweets [Mm],28.0,784.0
+2026-03-02,SARJAPUR,Rasgulla [mm] (1 Pc),111,Sweets [Mm],6.0,168.0
+2026-03-03,SARJAPUR,Rasgulla [mm] (1 Pc),111,Sweets [Mm],21.0,588.0
+2026-03-03,SARJAPUR,Rasgulla [mm] (5 Pcs),111,Sweets [Mm],1.0,140.0
+2026-03-01,SARJAPUR,Sabji Poori [mm],112,"Breakfast, Lunch & Dinner [MM]",2.0,198.0
+2026-03-02,SARJAPUR,Sabji Poori [mm],112,"Breakfast, Lunch & Dinner [MM]",2.0,198.0
+2026-03-03,SARJAPUR,Sabji Poori [mm],112,"Breakfast, Lunch & Dinner [MM]",5.0,495.0
+2026-03-01,SARJAPUR,Samosa,samosa,Chaat [Mm],42.0,1176.0
+2026-03-02,SARJAPUR,Samosa,samosa,Chaat [Mm],22.0,616.0
+2026-03-03,SARJAPUR,Samosa,samosa,Chaat [Mm],10.0,280.0
+2026-03-01,SARJAPUR,Samosa & Gulab Jamun Combo (5 Each),samosa & gulab jamun,Combos [MM],1.0,360.0
+2026-03-01,SARJAPUR,Sev Poori [mm],115,Chaat [Mm],3.0,237.0
+2026-03-03,SARJAPUR,Sev Poori [mm],115,Chaat [Mm],1.0,79.0
+2026-03-01,SARJAPUR,Shakar Para [200gm] (250 Gm),117,Savouries[MM],2.0,283.0
+2026-03-03,SARJAPUR,Shakar Para [200gm] (250 Gm),117,Savouries[MM],5.0,687.24
+2026-03-03,SARJAPUR,Shakar Para [mm] (1 Kg),117,Savouries[MM],0.5,270.0
+2026-03-01,SARJAPUR,Sizzling Brownie With Hot Chocolate  [cr],158,Sundaes [Cr],2.0,338.0
+2026-03-02,SARJAPUR,Son Papdi (1 Pc),son papdi.,Sweets [Mm],1.0,35.0
+2026-03-03,SARJAPUR,Son Papdi (1 Pc),son papdi.,Sweets [Mm],1.0,46.0
+2026-03-02,SARJAPUR,Son Papdi (250 Gm),son papdi.,Sweets [Mm],1.0,178.0
+2026-03-01,SARJAPUR,Sooji Paani Poori (6 Pcs),Sooji paani poori,Chaat [Mm],1.0,79.0
+2026-03-03,SARJAPUR,Spicy Namak Para,spicy namak para,Savouries[MM],0.3,162.0
+2026-03-01,SARJAPUR,Strawberry Ice Cream,209,Ice Creams [Cr],1.0,236.19
+2026-03-03,SARJAPUR,Sugar Free Dry Fruit Ladoo (1 Kg),dry fruit laddoo.,Premium Dry Fruit Sweets,0.24,307.2
+2026-03-01,SARJAPUR,Sugar Free Dry Fruit Ladoo (1 Pc),dry fruit laddoo.,Premium Dry Fruit Sweets,2.0,100.0
+2026-03-03,SARJAPUR,Sugar Free Dry Fruit Ladoo (500gm),dry fruit laddoo.,Premium Dry Fruit Sweets,1.0,640.0
+2026-03-03,SARJAPUR,Sweet Lime,sweet lime.,Juices [Cr],1.0,89.0
+2026-03-01,SARJAPUR,Sweet Panjabi Lassi [mm],Sweet Panjabi Lassi,Beverages [Mm],1.0,70.0
+2026-03-02,SARJAPUR,Sweet Panjabi Lassi [mm],Sweet Panjabi Lassi,Beverages [Mm],6.0,420.0
+2026-03-01,SARJAPUR,Tandoori Paneer Tikka Grilled,tandoori paneer tikk,Quick Bites [Cr],1.0,149.0
+2026-03-01,SARJAPUR,Tea [cr] (Full),125,Beverages [Mm],17.0,340.0
+2026-03-02,SARJAPUR,Tea [cr] (Full),125,Beverages [Mm],15.0,300.0
+2026-03-03,SARJAPUR,Tea [cr] (Full),125,Beverages [Mm],22.0,440.0
+2026-03-02,SARJAPUR,Thandai  750ml,thandai  750ml,Beverages [Mm],1.0,380.0
+2026-03-03,SARJAPUR,Thick Mango Shake,thick mango shake,MANGO MANIA,1.0,189.0
+2026-03-01,SARJAPUR,Tropical Twist,tropical twist.,Juices [Cr],3.0,297.0
+2026-03-01,SARJAPUR,Truffle Temptation (4 Inch),truffle temptation,Waffles [Cr],2.0,318.0
+2026-03-01,SARJAPUR,Vada Pav (pcs),130,Chaat [Mm],5.0,236.7
+2026-03-02,SARJAPUR,Vada Pav [mm],130,Chaat [Mm],8.0,323.7
+2026-03-03,SARJAPUR,Vada Pav [mm],130,Chaat [Mm],8.0,353.7
+2026-03-01,SARJAPUR,Valencia Orange Juice [cr],263,Juices [Cr],1.0,99.0
+2026-03-02,SARJAPUR,Vanilla [cr],223,Ice Creams [Cr],1.0,79.0
+2026-03-03,SARJAPUR,Veg Cheese Grilled Sandwhi [cr],247,Quick Bites [Cr],1.0,149.0
+2026-03-01,SARJAPUR,Waffle Cone,waffle cone.,Ice Creams [Cr],7.0,70.0
+2026-03-01,SARJAPUR,Watermelon Twist [cr],262,Juices [Cr],2.0,178.0
+2026-03-02,SARJAPUR,Watermelon Twist [cr],262,Juices [Cr],1.0,89.0
+2026-03-03,SARJAPUR,Watermelon Twist [cr],262,Juices [Cr],1.0,89.0
